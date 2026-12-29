@@ -30,5 +30,5 @@ R · Google Colab · Extreme Value Analysis · Monte Carlo Simulation
 
 ## Project Files
 
-- [Computational Analysis](final-version.ipynb)
-- [Final Project Report](final_report.pdf)
+- [Computational Analysis](final-analysis.ipynb)
+- [Final Project Report](final-report.pdf)
